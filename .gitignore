@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+
+# build React
+dist/
+
+# build Electron
+release/
+win-unpacked/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment
+.env
+.env.local
+.env.production
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Electron Builder
+*.blockmap
+latest.yml
+builder-debug.yml
+builder-effective-config.yaml
+
+# installers
+*.exe
+*.msi

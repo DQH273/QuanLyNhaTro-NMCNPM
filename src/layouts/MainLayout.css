@@ -1,0 +1,33 @@
+.sidebar {
+  background: #1f2937;
+  min-height: 100vh;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  height: 48px;
+
+  color: white;
+  text-decoration: none;
+
+  border-radius: 10px;
+
+  padding: 0 16px;
+
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  background: #374151;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 40px;
+}
