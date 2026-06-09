@@ -50,10 +50,14 @@ export default function InvoiceList() {
   };
 
   const filteredInvoices = invoices.filter((invoice) => {
+    const fullName = invoice.full_name || "";
+    const roomCode = invoice.room_code || "";
+    const invoiceMonth = invoice.invoice_month || "";
+
     const matchKeyword =
-      invoice.full_name.toLowerCase().includes(keyword.toLowerCase()) ||
-      invoice.room_code.toLowerCase().includes(keyword.toLowerCase()) ||
-      invoice.invoice_month.includes(keyword);
+      fullName.toLowerCase().includes(keyword.toLowerCase()) ||
+      roomCode.toLowerCase().includes(keyword.toLowerCase()) ||
+      invoiceMonth.includes(keyword);
 
     const matchStatus =
       statusFilter === "all" || invoice.status === statusFilter;
@@ -109,9 +113,9 @@ export default function InvoiceList() {
               <tr key={invoice.id}>
                 <td>{index + 1}</td>
 
-                <td>{invoice.full_name}</td>
+                <td>{invoice.full_name || "Đã xóa khách thuê"}</td>
 
-                <td>{invoice.room_code}</td>
+                <td>{invoice.room_code || "Đã xóa phòng"}</td>
 
                 <td>{invoice.invoice_month}</td>
 
